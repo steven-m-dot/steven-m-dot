@@ -8,6 +8,8 @@
 
 Based in Malawi · Open to international and remote opportunities
 
+<img src="assets/economics-equations.svg" width="820" height="70" alt="Moving economics equations" />
+
 </div>
 
 ---
